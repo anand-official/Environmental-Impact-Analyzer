@@ -1,0 +1,3 @@
+CREATE DATABASE env_impact;
+CREATE DATABASE airflow;
+

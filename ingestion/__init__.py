@@ -1,0 +1,2 @@
+"""OpenAQ ingestion package."""
+
